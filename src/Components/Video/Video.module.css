@@ -1,0 +1,15 @@
+video {
+  width: 500px;
+  height: 500px;
+  background-color: red;
+}
+.button {
+  padding: 16px;
+  outline: none;
+  border: none;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
